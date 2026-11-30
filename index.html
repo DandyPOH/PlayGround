@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#071b2b" />
+  <title>Tempest Line — Squall Riders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Tempest Line surf game"></canvas>
+    <div class="topbar">
+      <a class="brand" href="#" aria-label="Tempest Line home"><span class="brand-mark">✦</span><span>TEMPEST<span class="brand-light">LINE</span></span></a>
+      <div class="level-tag"><span class="live-dot"></span> CHAPTER 04 <b>·</b> THE GLASS TIDE</div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound">♫ <span>SOUND ON</span></button>
+    </div>
+    <section class="hud" id="hud" aria-live="polite">
+      <div class="hud-left">
+        <div class="metric"><span class="metric-label">DISTANCE TO BEACON</span><strong id="distance">1,600<span>m</span></strong></div>
+        <div class="progress-track"><i id="progress"></i><span class="beacon-marker">◆</span></div>
+      </div>
+      <div class="hud-center">
+        <div class="hearts" id="hearts" aria-label="Three hearts"><span>♥</span><span>♥</span><span>♥</span></div>
+        <div class="score-label">PEARLS <b id="score">000</b></div>
+      </div>
+      <div class="gust-meter" id="gustMeter"><span class="gust-icon">〰</span><div><small>GUST CATCH</small><strong id="gustText">READY</strong></div><i class="gust-ring"></i></div>
+    </section>
+    <div class="toast" id="toast"></div>
+    <div class="overlay intro" id="intro">
+      <div class="intro-card">
+        <div class="eyebrow"><span></span> A NEW FRONT IS ROLLING IN</div>
+        <h1>RIDE THE<br><em>GLASS TIDE.</em></h1>
+        <p class="lead">Cut through the squall. Read the wind. Make it to the beacon.</p>
+        <div class="rider-credit"><div class="avatar">M</div><div><b>MIRA SOL</b><small>STORM RIDER · NORTH COAST</small></div><span class="rider-star">✦</span></div>
+        <div class="briefing">
+          <div><kbd>←</kbd><kbd>→</kbd><span>CARVE LANES</span></div>
+          <div><kbd>SPACE</kbd><span>POP OVER REEF</span></div>
+          <div><kbd>SHIFT</kbd><span>GUST CATCH</span></div>
+        </div>
+        <button class="primary" id="startBtn">DROP IN <span>→</span></button>
+        <div class="touch-hint">ON MOBILE: SWIPE TO CARVE · TAP THE WIND BUTTON TO CATCH</div>
+      </div>
+    </div>
+    <div class="overlay result hidden" id="result">
+      <div class="result-card"><div class="result-icon" id="resultIcon">✦</div><div class="eyebrow" id="resultEyebrow">THE COAST IS YOURS</div><h2 id="resultTitle">BEACON<br><em>REACHED.</em></h2><p id="resultCopy">Mira rode the storm clean through.</p><div class="result-stats"><div><small>PEARLS FOUND</small><b id="finalScore">000</b></div><div><small>RUN TIME</small><b id="finalTime">00:00</b></div></div><button class="primary" id="againBtn">RIDE AGAIN <span>↻</span></button></div>
+    </div>
+    <div class="mobile-controls" id="mobileControls"><button id="leftBtn" aria-label="Carve left">‹</button><button id="windBtn" aria-label="Catch a gust">〰<small>GUST</small></button><button id="jumpBtn" aria-label="Jump">↑<small>POP</small></button><button id="rightBtn" aria-label="Carve right">›</button></div>
+    <div class="bottom-hint" id="bottomHint"><span>← →</span> CARVE <i>·</i> <span>SPACE</span> POP <i>·</i> <span>SHIFT</span> CATCH THE WIND</div>
+    <div class="vignette"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
